@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toggle Light & Dark Mode</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1 id="mode-text">LIGHT MODE</h1>
+
+      <div class="toggle-wrapper">
+        <input type="checkbox" id="toggle" />
+        <label for="toggle" class="toggle-label">
+          <div class="toggle-ball">
+            <span id="icon">☀️</span>
+          </div>
+        </label>
+      </div>
+
+      <p class="desc">
+        Klik toggle di atas buat ganti tema. Pilihan kamu bakal otomatis
+        kesimpen, jadi next time buka halaman ini tema-nya tetep sama kayak yang
+        terakhir kamu pilih.
+      </p>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
